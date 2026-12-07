@@ -1,0 +1,72 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    addressable (2.10.0)
+      public_suffix (>= 2.0.2, < 8.0)
+    baran (0.1.12)
+    bigdecimal (3.3.1)
+    csv (3.3.7)
+    event_stream_parser (1.0.2)
+    faraday (2.15.1)
+      faraday-net_http (>= 2.0, < 3.6)
+      json
+      logger
+    faraday-multipart (1.2.0)
+      multipart-post (~> 2.0)
+    faraday-net_http (3.5.0)
+      net-http (~> 0.5)
+    json (3.2.0)
+    json-schema (5.2.2)
+      addressable (~> 2.8)
+      bigdecimal (~> 3.1)
+    langchainrb (0.19.5)
+      baran (~> 0.1.9)
+      csv
+      json-schema (>= 4, < 6)
+      matrix
+      pragmatic_segmenter (~> 0.3.0)
+      zeitwerk (~> 2.5)
+    logger (1.7.0)
+    matrix (0.4.3)
+    multipart-post (2.4.1)
+    net-http (0.10.0)
+      net-protocol (>= 0.3.0)
+      uri (>= 0.11.1)
+    net-protocol (0.4.0)
+      timeout
+    numo-narray-alt (0.12.1)
+    pragmatic_segmenter (0.3.24)
+    public_suffix (7.1.0)
+    rice (4.12.0)
+    ruby-openai (7.1.0)
+      event_stream_parser (>= 0.3.0, < 2.0.0)
+      faraday (>= 1)
+      faraday-multipart (>= 1)
+    safetensors (0.3.0-x86_64-linux)
+    timeout (0.6.1)
+    tokenizers (0.7.0-x86_64-linux)
+    torch-rb (0.27.0)
+      rice (>= 4.8)
+    transformers-rb (0.2.0)
+      logger
+      numo-narray-alt (>= 0.10)
+      safetensors (>= 0.1.1)
+      tokenizers (>= 0.5.3)
+      torch-rb (>= 0.17.1)
+    uri (1.1.2)
+    zeitwerk (2.8.3)
+
+PLATFORMS
+  x86_64-linux
+
+DEPENDENCIES
+  langchainrb (~> 0.19.5)
+  ruby-openai (~> 7.1.0)
+  torch-rb (~> 0.27.0)
+  transformers-rb (~> 0.2.0)
+
+RUBY VERSION
+   ruby 3.4.13p195
+
+BUNDLED WITH
+   2.6.9

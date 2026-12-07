@@ -1,0 +1,16 @@
+# Book texts: Tolkien's works are under copyright, so the corpus stays local
+/data/
+
+# Trained model weights and generated training data (they quote the books)
+/models/
+/datasets/
+
+# Native libraries (LibTorch for torch-rb) and installed gems
+/vendor/
+
+# Local Bundler settings (machine-specific paths, e.g. to LibTorch)
+/.bundle/
+
+.env
+/log/
+/tmp/
